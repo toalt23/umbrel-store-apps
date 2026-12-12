@@ -1,0 +1,37 @@
+manifestVersion: 1
+id: toalt23-emerge
+name: "Emerge"
+tagline: See the patterns miners leave in every Bitcoin block
+icon: https://raw.githubusercontent.com/toalt23/umbrel-store-apps/master/toalt23-emerge/icon.svg
+category: bitcoin
+version: "0.1.0"
+port: 3451
+description: |-
+  Emerge reads blocks straight from your own Bitcoin Node app and shows the values miners vary from block to block, so patterns can emerge.
+
+  On the first start it scans the last 50,000 blocks (about a year) into a local database, then keeps up with every new block. Nothing leaves your Umbrel.
+
+  It looks at:
+  - Version bits (BIP320 / ASICBoost): which bits miners actually roll
+  - Nonce: how the 32-bit nonce is spread across the whole space
+  - Coinbase extranonce: how much miner-chosen space each block uses
+  - Coinbase tags: which markers (pools, solo miners) appear and how often
+  - Block timing: the spacing between blocks
+
+  Needs the Bitcoin Node app. A full (non-pruned) node lets Emerge read coinbase data for the whole window; a pruned node still gives every header value.
+
+  Emerge is activated once with a license key from the developer; until then the dashboard stays locked.
+developer: toalt23
+website: https://github.com/toalt23/umbrel-store-apps
+submitter: toalt23
+submission: https://github.com/toalt23/umbrel-store-apps
+repo: https://github.com/toalt23/umbrel-store-apps
+support: https://github.com/toalt23/umbrel-store-apps/issues
+gallery: []
+releaseNotes: >-
+  First release: scans the last 50,000 blocks and shows coinbase tags and block timing. Version, nonce and extranonce views follow.
+dependencies:
+  - bitcoin
+path: ""
+defaultUsername: ""
+defaultPassword: ""
