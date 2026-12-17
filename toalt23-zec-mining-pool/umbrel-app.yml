@@ -4,7 +4,7 @@ name: Z-Nonce
 tagline: ZEC solo mining pool with fresh entropy on every job
 icon: https://raw.githubusercontent.com/toalt23/umbrel-store-apps/master/toalt23-zec-mining-pool/icon.svg?v=2.0.0
 category: Development
-version: "2.0.10"
+version: "2.0.11"
 port: 3000
 description: |-
   Mine Zcash solo on your Umbrel. Z-Nonce runs a Zakura full node with a built-in stratum pool, so your Equihash ASICs get their work straight from your own node. There are no pool fees and no third party in between, and every block you find pays the full miner reward to your own address.
@@ -32,9 +32,7 @@ gallery:
   - https://raw.githubusercontent.com/toalt23/umbrel-store-apps/master/toalt23-zec-mining-pool/gallery/4-settings.png
   - https://raw.githubusercontent.com/toalt23/umbrel-store-apps/master/toalt23-zec-mining-pool/gallery/5-sync.png
 releaseNotes: >-
-  Important update: brings the Zakura node to 1.10.1. Zakura 1.9.1 stopped at a fixed block height around December 15, after that the pool gets no new mining jobs.
-  Zakura 1.10.1 also activates the NU8 network upgrade (expected December 17) and runs until about December 29, so another update will follow.
-  The "low" share difficulty preset is now 52 (was 64).
+  The block reward is shown again after the NU8 network upgrade. NU8 introduced a new coinbase transaction format (v7), which the pool can now read.
 dependencies: []
 path: ""
 defaultUsername: ""
