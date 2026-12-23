@@ -27,11 +27,12 @@ submission: https://github.com/toalt23/umbrel-store-apps
 repo: https://github.com/toalt23/umbrel-store-apps
 support: https://github.com/toalt23/umbrel-store-apps/issues
 gallery:
-  - https://raw.githubusercontent.com/toalt23/umbrel-store-apps/master/toalt23-entropic-pool/gallery/1-pool.png
-  - https://raw.githubusercontent.com/toalt23/umbrel-store-apps/master/toalt23-entropic-pool/gallery/2-entropy.png
-  - https://raw.githubusercontent.com/toalt23/umbrel-store-apps/master/toalt23-entropic-pool/gallery/3-worker.png
-  - https://raw.githubusercontent.com/toalt23/umbrel-store-apps/master/toalt23-entropic-pool/gallery/4-explorer.png
-  - https://raw.githubusercontent.com/toalt23/umbrel-store-apps/master/toalt23-entropic-pool/gallery/5-settings.png
+  - https://raw.githubusercontent.com/toalt23/umbrel-store-apps/master/toalt23-entropic-pool/gallery/1-pool.png?v=0.5.1
+  - https://raw.githubusercontent.com/toalt23/umbrel-store-apps/master/toalt23-entropic-pool/gallery/2-entropy.png?v=0.5.1
+  - https://raw.githubusercontent.com/toalt23/umbrel-store-apps/master/toalt23-entropic-pool/gallery/3-worker.png?v=0.5.1
+  - https://raw.githubusercontent.com/toalt23/umbrel-store-apps/master/toalt23-entropic-pool/gallery/4-explorer.png?v=0.5.1
+  - https://raw.githubusercontent.com/toalt23/umbrel-store-apps/master/toalt23-entropic-pool/gallery/5-settings.png?v=0.5.1
+  - https://raw.githubusercontent.com/toalt23/umbrel-store-apps/master/toalt23-entropic-pool/gallery/6-wallet.png?v=0.5.1
 releaseNotes: >-
   Fix: dialogs (check backup, send, change password) no longer lose the cursor every 10 seconds while you type. v0.5.0 renamed Entropic Pool to B-Nonce and added the built-in wallet.
 dependencies:
