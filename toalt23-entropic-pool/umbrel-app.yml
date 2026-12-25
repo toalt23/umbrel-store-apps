@@ -2,9 +2,9 @@ manifestVersion: 1
 id: toalt23-entropic-pool
 name: "B-Nonce"
 tagline: Solo-mine Bitcoin on your own node, with fresh entropy for every block
-icon: https://raw.githubusercontent.com/toalt23/umbrel-store-apps/master/toalt23-entropic-pool/icon.svg?v=0.5.3
+icon: https://raw.githubusercontent.com/toalt23/umbrel-store-apps/master/toalt23-entropic-pool/icon.svg?v=0.5.4
 category: bitcoin
-version: "0.5.3"
+version: "0.5.4"
 port: 3450
 description: |-
   Solo-mine Bitcoin on your Umbrel, straight from your own Bitcoin Node app. B-Nonce is a stratum pool for SHA-256 miners like NerdQaxe, Bitaxe, NerdAxe or Antminer. There are no pool fees and no third party: every block a miner finds pays the full reward to the Bitcoin address in its username.
@@ -34,7 +34,7 @@ gallery:
   - https://raw.githubusercontent.com/toalt23/umbrel-store-apps/master/toalt23-entropic-pool/gallery/5-settings.png?v=0.5.1
   - https://raw.githubusercontent.com/toalt23/umbrel-store-apps/master/toalt23-entropic-pool/gallery/6-wallet.png?v=0.5.1
 releaseNotes: >-
-  Fixes from a full code review. A new network block always reaches the miners at once, and a found block is saved to disk and submitted again for about an hour, also across a restart of the node or the app. The wallet file is protected against damage, and the balance comes back if the Bitcoin Node app loses its wallet data. Statistics survive power cuts, and miners no longer repeat work after a difficulty change.
+  Restoring a wallet now survives restarts, the search for your coins goes on where it stopped. When the Bitcoin Node is away for more than 10 minutes, mining pauses so miners can switch to their backup pool, and starts again by itself. Changing the coinbase tag no longer discards running work. Small fixes in the explorer and the send form. v0.5.3 brought the fixes from a full code review.
 dependencies:
   - bitcoin
 path: ""
