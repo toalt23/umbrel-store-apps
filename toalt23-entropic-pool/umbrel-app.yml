@@ -2,9 +2,9 @@ manifestVersion: 1
 id: toalt23-entropic-pool
 name: "B-Nonce"
 tagline: Solo-mine Bitcoin on your own node, with fresh entropy for every block
-icon: https://raw.githubusercontent.com/toalt23/umbrel-store-apps/master/toalt23-entropic-pool/icon.svg?v=0.5.1
+icon: https://raw.githubusercontent.com/toalt23/umbrel-store-apps/master/toalt23-entropic-pool/icon.svg?v=0.5.2
 category: bitcoin
-version: "0.5.1"
+version: "0.5.2"
 port: 3450
 description: |-
   Solo-mine Bitcoin on your Umbrel, straight from your own Bitcoin Node app. B-Nonce is a stratum pool for SHA-256 miners like NerdQaxe, Bitaxe, NerdAxe or Antminer. There are no pool fees and no third party: every block a miner finds pays the full reward to the Bitcoin address in its username.
@@ -34,7 +34,7 @@ gallery:
   - https://raw.githubusercontent.com/toalt23/umbrel-store-apps/master/toalt23-entropic-pool/gallery/5-settings.png?v=0.5.1
   - https://raw.githubusercontent.com/toalt23/umbrel-store-apps/master/toalt23-entropic-pool/gallery/6-wallet.png?v=0.5.1
 releaseNotes: >-
-  Fix: dialogs (check backup, send, change password) no longer lose the cursor every 10 seconds while you type. v0.5.0 renamed Entropic Pool to B-Nonce and added the built-in wallet.
+  A found block is no longer lost to a short hiccup between pool and node: the submission is retried on connection errors and timeouts, and a block that reached the node is recognized even if the answer got lost. v0.5.0 renamed Entropic Pool to B-Nonce and added the built-in wallet.
 dependencies:
   - bitcoin
 path: ""
